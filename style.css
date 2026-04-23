@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(151, 176, 151);
+    margin: 0;
+}
+
+.logo img {
+    height: 90px;
+    width: auto;
+}
+
+.signin-btn {
+    background-color: rgb(128, 136, 115);
+    padding: 8px 16px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 15;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-start; /* instead of space-between */
+    align-items: center;
+    padding: 15px 30px;
+    gap: 20px; /* adds space between logo & button */
+  }
